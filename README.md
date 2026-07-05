@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Volodymyr 👋
 
-<!--
-**volodymyr-simchenko/volodymyr-simchenko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm based in Berlin and currently applying for an Ausbildung
+as a Fachinformatiker für Anwendungsentwicklung.
 
-Here are some ideas to get you started:
+### Languages & Tools
+C / C++ · Java · Python · HTML · CSS · JavaScript  
+Linux · Git · Qt · ncurses · SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+A few of my university C++ projects are pinned below.
+
+### Languages
+🇩🇪 Deutsch (B1) · 🇬🇧 English · 🇺🇦 Ukrainian / Russian (native)
